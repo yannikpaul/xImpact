@@ -67,75 +67,35 @@ https://github.com/yannikpaul/beyond-outcome-bias
 
 ## Mathematical Definition
 
-For an action \(a_i\) in time frame \(t_i\), Stage 1 provides the risk-adjusted action components
+For an action $$a_i$$ in time frame $$t_i$$, Stage 1 provides the risk-adjusted action components
 
-\[
-\Delta P(scores \mid success)_{adj}(a_i)
-\]
+$$\Delta P(scores \mid success)_{adj}(a_i)$$
 
 and
 
-\[
-\Delta P(concedes \mid fail)_{adj}(a_i).
-\]
+$$\Delta P(concedes \mid fail)_{adj}(a_i).$$
 
 The match-context layer estimates how a hypothetical goal would change an outcome probability:
 
-\[
-\Delta P(outcome \mid scores)(t)
-=
-P(outcome \mid team\ scores)(t)
--
-P(outcome \mid current\ state)(t-1)
-\]
+$$\Delta P(outcome \mid scores)(t) = P(outcome \mid team\ scores)(t) - P(outcome \mid current\ state)(t-1)$$
 
-\[
-\Delta P(outcome \mid concedes)(t)
-=
-P(outcome \mid team\ concedes)(t)
--
-P(outcome \mid current\ state)(t-1).
-\]
+$$\Delta P(outcome \mid concedes)(t) = P(outcome \mid team\ concedes)(t) - P(outcome \mid current\ state)(t-1).$$
 
 The components are combined multiplicatively:
 
-\[
-xImpact \mid scores(a_i)
-=
-\Delta P(scores \mid success)_{adj}(a_i)
-\cdot
-\Delta P(outcome \mid scores)(t_i)
-\]
+$$xImpact \mid scores(a_i) = \Delta P(scores \mid success)_{adj}(a_i) \cdot \Delta P(outcome \mid scores)(t_i)$$
 
-\[
-xImpact \mid concedes(a_i)
-=
-\Delta P(concedes \mid fail)_{adj}(a_i)
-\cdot
-\Delta P(outcome \mid concedes)(t_i).
-\]
+$$xImpact \mid concedes(a_i) = \Delta P(concedes \mid fail)_{adj}(a_i) \cdot \Delta P(outcome \mid concedes)(t_i).$$
 
 For win probability:
 
-\[
-xImpact_{win}(a_i)
-=
-xImpact_{win}\mid scores(a_i)
--
-xImpact_{win}\mid concedes(a_i).
-\]
+$$xImpact_{win}(a_i) = xImpact_{win}\mid scores(a_i) - xImpact_{win}\mid concedes(a_i).$$
 
 The same calculation is performed for draw probability.
 
 Finally,
 
-\[
-xImpact_{points}(a_i)
-=
-3 \cdot xImpact_{win}(a_i)
-+
-xImpact_{draw}(a_i).
-\]
+$$xImpact_{points}(a_i) = 3 \cdot xImpact_{win}(a_i) + xImpact_{draw}(a_i).$$
 
 `xImpact_win` can be interpreted as the expected contribution of an action to winning probability, while `xImpact_points` translates the framework into expected league points.
 
@@ -180,8 +140,8 @@ The counterfactual outcome probabilities are compared with the **preceding basel
 
 For physical consistency:
 
-- \(\Delta P(win \mid scores) \ge 0\)
-- \(\Delta P(win \mid concedes) \le 0\)
+- $$\Delta P(win \mid scores) \ge 0$$
+- $$\Delta P(win \mid concedes) \le 0$$
 
 Small violations caused by simulation noise are clipped to zero. In the final analysis, these cases are rare and small in magnitude.
 
@@ -212,8 +172,8 @@ The Ranked Probability Score decreases over match time and improves over the pre
 
 Among **611 outfield players** with at least 500 actions and appearances in at least 15 matches:
 
-- Kendall's \(\tau = 0.72\)
-- Spearman's \(\rho = 0.89\)
+- Kendall's $$\tau = 0.72$$
+- Spearman's $$\rho = 0.89$$
 - **32.9%** change quartile between risk-adjusted VAEP and xImpact
 - mean absolute rank shift: **58.9 positions**
 - mean rank shift among the top 20% by adjusted VAEP: **51.5 positions**
