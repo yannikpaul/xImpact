@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript. Publication metadata will be updated once the official version is available."
+title: "xImpact: Research Code for Context-Sensitive Soccer Action Evaluation"
+type: software
+authors:
+  - family-names: "Paul"
+    given-names: "Yannik"
+repository-code: "https://github.com/yannikpaul/ximpact"
+license: "MIT"
+preferred-citation:
+  type: generic
+  title: "Expected Impact on Match Outcome: A Multi-Level Probabilistic Framework for Context-Sensitive Soccer Action Evaluation"
+  authors:
+    - family-names: "Paul"
+      given-names: "Yannik"
+    - family-names: "Memmert"
+      given-names: "Daniel"
+    - family-names: "Klemp"
+      given-names: "Maximilian"
+  year: 2026

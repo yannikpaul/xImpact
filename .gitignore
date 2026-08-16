@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated data / models
+data/*.h5
+data/*.hdf5
+data/*.parquet
+data/*.csv
+models/*
+results/*
+!models/.gitkeep
+!results/.gitkeep
+!data/README.md
+!data/odds/README.md
+
+# Betting odds / mappings supplied locally
+data/odds/*.csv
+
+# Credentials
+credentials.json
+secrets.*
