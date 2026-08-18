@@ -1,12 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the accompanying manuscript. Publication metadata will be updated once the official version is available."
+
+message: "If you use this software, please cite the accompanying MLSA 2026 preprint."
+
 title: "xImpact: Research Code for Context-Sensitive Soccer Action Evaluation"
+
 type: software
+
 authors:
   - family-names: "Paul"
     given-names: "Yannik"
+
 repository-code: "https://github.com/yannikpaul/ximpact"
+
 license: "MIT"
+
 preferred-citation:
   type: generic
   title: "Expected Impact on Match Outcome: A Multi-Level Probabilistic Framework for Context-Sensitive Soccer Action Evaluation"
@@ -18,3 +25,4 @@ preferred-citation:
     - family-names: "Klemp"
       given-names: "Maximilian"
   year: 2026
+  url: "https://dtai.cs.kuleuven.be/events/MLSA26/papers/MLSA26_paper_326.pdf"
