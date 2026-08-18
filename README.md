@@ -2,15 +2,13 @@
 
 **Expected Impact on Match Outcome — Context-sensitive soccer action evaluation**
 
-Research code accompanying the final manuscript:
+Research code accompanying:
 
-> **Paul, Y., Memmert, D., & Klemp, M. (2026).**  
-> *Expected Impact on Match Outcome: A Multi-Level Probabilistic Framework for Context-Sensitive Soccer Action Evaluation.*  
-> **Final manuscript — official publication metadata pending.**
-
-> [!NOTE]
-> The manuscript is final, but the official publication record is not yet available.  
-> DOI, venue, volume, pages, and the final publisher citation will be added once published.
+> **Paul, Y., Memmert, D., & Klemp, M. (2026).**    
+> *Expected Impact on Match Outcome: A Multi-Level Probabilistic Framework for Context-Sensitive Soccer Action Evaluation.*    
+> Machine Learning and Data Mining for Sports Analytics (MLSA 2026).
+> https://dtai.cs.kuleuven.be/events/MLSA26/papers/MLSA26_paper_326.pdf     
+> **Publication status:** The preprint is publicly available through MLSA 2026. Final proceedings metadata and DOI will be added once available.
 
 ## Overview
 
@@ -371,7 +369,7 @@ For this reason, xImpact should be treated as a **complement to context-independ
 
 ## Reproducibility Note
 
-The repository is aligned with the **final manuscript revision**. The official publisher citation is intentionally not fabricated before publication and will be added to `README.md` and `CITATION.cff` once available.
+The repository is aligned with the MLSA 2026 preprint. The final proceedings citation and DOI will be added once available.
 
 The complete numerical reproduction additionally requires:
 
@@ -384,16 +382,14 @@ These generated/third-party datasets are intentionally excluded from Git.
 
 ## Citation
 
-Until the official publication metadata are available, please cite the manuscript as:
+Until the final proceedings metadata and DOI are available, please cite the preprint as:
 
 ```text
 Paul, Y., Memmert, D., & Klemp, M. (2026).
 Expected Impact on Match Outcome: A Multi-Level Probabilistic Framework
 for Context-Sensitive Soccer Action Evaluation.
-Manuscript, final revision.
+MLSA 2026 preprint.
 ```
-
-`CITATION.cff` will be updated with the official DOI and proceedings metadata after publication.
 
 ## Acknowledgements
 
